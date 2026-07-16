@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&background=00000000&center=true&vCenter=true&width=600&lines=Building+ML+Models+that+Matter;Turning+Raw+Data+into+Insights;Python+%7C+SQL+%7C+Power+BI+%7C+TensorFlow;Always+Learning%2C+Always+Building" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A78BFA&background=00000000&center=true&vCenter=true&width=600&lines=Building+ML+Models+that+Matter;Turning+Raw+Data+into+Insights;Python+%7C+SQL+%7C+Power+BI+%7C+Machine+Learning;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 
 <br/><br/>
 

@@ -150,20 +150,6 @@ Java • Spring Boot • Spring Security • Spring Data JPA • Hibernate • M
 
 <br/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=himanshuvjj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshuvjj&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=himanshuvjj&theme=tokyonight&hide_border=true" width="60%"/>
-
-</div>
-
-<br/>
-
 ## 📫 Let's Connect
 
 <div align="center">
